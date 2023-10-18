@@ -21,9 +21,15 @@ _italico_ 🇮🇹
 ![OIP](imagens/OIP.jpg)
 
 > citação
+>
 > --autor
 
+um separador
 ***
+
+outro separador
+
+---
 
 > [!NOTE]
 > Uma nota importante
