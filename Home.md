@@ -6,11 +6,11 @@
 
 Link para [Github](http://github.com) ![icon](https://github.githubassets.com/images/modules/dashboard/onboarding/gh-desktop.png)
 
-**bold** 💣 
+**bold** 💣
 
-_italico_ 🇮🇹 
+_italico_ 🇮🇹
 
-`codigo` 😊 
+`codigo` 😊
 
 * item 1
 * item 2
@@ -18,7 +18,7 @@ _italico_ 🇮🇹
 1. item 1
 2. item 2
 
-![OIP](https://github.com/pmguerre-1/wikis/assets/146948000/c6d926f1-9505-4864-a79d-44d48b54748f)
+![OIP](imagens/OIP.jpg)
 
 > citação
 > --autor
@@ -31,7 +31,6 @@ _italico_ 🇮🇹
 [voltar ao titulo 1](#titulo-nivel-1)
 
 [link para pagina 2](pagina-2)
-
 
 | Numero | Nome |
 |-------:|:----:|
