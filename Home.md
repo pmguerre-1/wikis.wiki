@@ -18,6 +18,8 @@ _italico_
 1. item 1
 2. item 2
 
+![OIP](https://github.com/pmguerre-1/wikis/assets/146948000/c6d926f1-9505-4864-a79d-44d48b54748f)
+
 > citação
 > --autor
 
