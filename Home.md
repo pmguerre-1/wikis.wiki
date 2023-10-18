@@ -25,9 +25,15 @@ _italico_ 🇮🇹
 
 ***
 
-> [!NOTE]````````````````
+> [!NOTE]
 > Uma nota importante
 
 [voltar ao titulo 1](#titulo-nivel-1)
 
 [link para pagina 2](pagina-2)
+
+
+| Numero | Nome |
+|-------:|:----:|
+| 1234   | AA   |
+| 45656  | BB   |
