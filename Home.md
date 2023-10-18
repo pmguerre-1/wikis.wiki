@@ -6,11 +6,11 @@
 
 Link para [Github](http://github.com) ![icon](https://github.githubassets.com/images/modules/dashboard/onboarding/gh-desktop.png)
 
-**bold**
+**bold** 💣 
 
-_italico_
+_italico_ 🇮🇹 
 
-`codigo`
+`codigo` 😊 
 
 * item 1
 * item 2
