@@ -25,6 +25,9 @@ _italico_ 🇮🇹
 
 ***
 
+> [!NOTE]````````````````
+> Uma nota importante
+
 [voltar ao titulo 1](#titulo-nivel-1)
 
 [link para pagina 2](pagina-2)
