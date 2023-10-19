@@ -1,2 +1,2 @@
-* [A sintaxe Markdown](markdown)
-* [O markdown no github](github)
+* [A sintaxe básica do _Markdown_](markdown)
+* [A sintexe extendida do _Markdown_](github)
