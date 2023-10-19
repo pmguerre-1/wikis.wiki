@@ -86,7 +86,7 @@ cujo resultado é
 
 Finalmente, podem-se criar links para as seções de um documento, com por exemplo, o link [voltar acima](#a-sintaxe-basica-markdown) volta à seção "A sintaxe Markdown, no início da página.
 
-## Imagens {#teste}
+## Imagens
 
 Imagens são inseridas no texto de forma semelhante aos links, mas acrescentando um ponto de exclamação `!` imediatamente antes dos parenteses retos. No caso de imagens, o texto entre parenteses retos é opcional, mas é sempre aconselhável usar, caso a imagem não possa ser renderizada, será substituida pelo texto. Por exemplo, a imagem da linha abaixo foi inserida através do código `![markdown](https://seekicon.com/free-icon-download/markdown_4.png)` 
 
