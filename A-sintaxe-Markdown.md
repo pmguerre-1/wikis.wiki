@@ -118,22 +118,6 @@ Escrever citações de algum texto pode ser obtido começando a(s) linha(s) com 
 > explains how to use Markdown, the simple and easy-to-use markup
 > language you can use to format virtually any document.
 
-## Tabelas
-
-Tabelas são criadas da seguinte forma:
-
-```
-Número | Nome    | Código Postal | Morada
------: | ------- | :-----------: | :-----
-1234   | António | 8000          | Faro 
-56789  | João    | 8100          | Loulé
-```
-
-Número | Nome    | Código Postal | Morada
------: | ------- | :-----------: | :-----
-1234   | António | 8000          | Faro 
-56789  | João    | 8100          | Loulé
-
 ---
 
 A linha acima foi criada utilizando `---`, o que cria um separador horizontal.
