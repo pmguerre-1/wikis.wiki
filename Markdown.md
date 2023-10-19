@@ -142,7 +142,9 @@ Pode-se utilizar emojis indicando o seu nome entre dois `:`, por exemplo :thumbs
 
 A linha acima foi criada utilizando `---`, o que cria um separador horizontal.
 
-## No Github pode-se utilizar alertas, como por exemplo
+## Github
+
+No github pode-se utilizar alertas, como por exemplo
 
 ```
 > [!NOTE]
