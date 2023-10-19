@@ -2,9 +2,9 @@
 
 ---
 
-# O Markdown no Github
+# A sintaxe extendida do Markdown
 
-O Github implementa alguns formatos próprios, que podem não funcionar fora do github, e que são indicados nesta seção.
+Para além da sintaxe básica, existe uma sintaxe extendida, que pode não funcionar em alguns renderizadores. O Github implementa praticamente toda sintaxe extendida, e alguma própria que pode não funcionar fora do Github.
 
 ## Emojis
 
