@@ -1,4 +1,4 @@
-# A sintaxe Markdown
+# A sintaxe básica Markdown
 
 Acima está um título de nível 1 (criado utilizando `# A sintaxe Markdown`).
 
@@ -60,7 +60,7 @@ Existem diversas formas de realçar o texto:
 
 Links são criados indicando o texto do link entre parenteses retos `[texto]` e imediatamente de seguida indica-se o link entre parenteses `(link)`. Por exemplo, aqui está o link para o [github](https://github.com), e foi criado com o código `[github](https://github.com)`.
 
-Links relativos podem ser criados indicando não o URL, mas sim o caminho relativo (a partir da página que se está a criar a ligação) para o ficheiro que se quer ligar. No caso de se querer links para outras páginas da wiki, basta meter o nome de página no url, por exemplo, o código `[página 2](pagina2)` cria um link com o texto `página 2` para a página da wiki de nome `pagina-2`, e resulta na ligação para a [página 2](pagina-2). No caso de se querer ligar para um ficheiro no repositório principal, é necessário ir à diretoria anterior, e depois a ligação do ficheiro. Por exemplo, `[LICENÇA](../blob/main/LICENSE)` cria um link para o ficheiro com a [LICENÇA](../blob/master/LICENSE) deste repositório.
+Links relativos podem ser criados indicando não o URL, mas sim o caminho relativo (a partir da página que se está a criar a ligação) para o ficheiro que se quer ligar. No caso de se querer links para outras páginas da wiki, basta meter o nome de página no url, por exemplo, o código `[markdown no github](github)` cria um link com o texto `markdown no github` para a página da wiki de nome `github`, e resulta na ligação para a [markdown no github](github). No caso de se querer ligar para um ficheiro no repositório principal, é necessário ir à diretoria anterior, e depois a ligação do ficheiro. Por exemplo, `[LICENÇA](../blob/main/LICENSE)` cria um link para o ficheiro com a [LICENÇA](../blob/master/LICENSE) deste repositório.
 
 Outra forma de criar links é através de links de referência, como por exemplo:
 
@@ -94,7 +94,7 @@ Imagens são inseridas no texto de forma semelhante aos links, mas acrescentando
 
 ## Código
 
-Pode-se escrever código na linha escrevendo o código entre dois `` ` ``, como por exemplo, o comando `print("Hello World!")` foi obtido pelo código `` `print("Hello World!)"` ``
+Pode-se escrever código na linha escrevendo o código entre dois `` ` ``, como por exemplo, o comando `print("Hello World!")` foi obtido pelo código `` `print("Hello World!")` ``
 
 No caso de ser necessário escrever uma listagem de código, deve-se escrever a listagem entre dois blocos que iniciam com `` ``` ``, como por exemplo
 
@@ -134,39 +134,6 @@ Número | Nome    | Código Postal | Morada
 1234   | António | 8000          | Faro 
 56789  | João    | 8100          | Loulé
 
-## Emojis
-
-Pode-se utilizar emojis indicando o seu nome entre dois `:`, por exemplo :thumbsup: (`:thumbsup:`), :smile: (`:smile:`) ou :balloon: (`:balloon:`)
-
 ---
 
 A linha acima foi criada utilizando `---`, o que cria um separador horizontal.
-
-## Github
-
-No github pode-se utilizar alertas, como por exemplo
-
-```
-> [!NOTE]
-> Uma nota
-
-> [!IMPORTANT]
-> Uma nota importante
-
-> [!WARNING]
-> Uma nota de aviso
-```
- vai crias as seguintes notas
-
-> [!NOTE]
-> Uma nota
-
-> [!IMPORTANT]
-> Uma nota importante
-
-> [!WARNING]
-> Uma nota de aviso
-
----
-
-![icon](https://github.githubassets.com/images/modules/dashboard/onboarding/gh-desktop.png)
