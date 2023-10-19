@@ -27,6 +27,14 @@ Número | Nome    | Código Postal | Morada
 
 Pode-se utilizar emojis indicando o seu nome entre dois `:`, por exemplo :thumbsup: (`:thumbsup:`), :smile: (`:smile:`) ou :balloon: (`:balloon:`)
 
+## Listas de tarefas
+
+Listas de tarefas podem ser criadas utilizando `- [ ]` e depois o texto da tarefa. Caso a tarefa já esteja concluida pode ser marcada com um `[x]`.
+
+- [x] Fazer o PDF da aula sobre Wikis
+- [ ] Meter o PDF na tutoria
+- [ ] Ir para a aula
+
 ## Alertas
 
 No github pode-se utilizar alertas, como por exemplo
