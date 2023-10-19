@@ -62,7 +62,7 @@ Links são criados indicando o texto do link entre parenteses retos `[texto]` e 
 
 Links relativos podem ser criados indicando não o URL, mas sim o caminho relativo (a partir da página que se está a criar a ligação) para o ficheiro que se quer ligar. No caso de se querer links para outras páginas da wiki, basta meter o nome de página no url, por exemplo, o código `[página 2](pagina2)` cria um link com o texto `página 2` para a página da wiki de nome `pagina-2`, e resulta na ligação para a [página 2](pagina-2). No caso de se querer ligar para um ficheiro no repositório principal, é necessário ir à diretoria anterior, e depois a ligação do ficheiro. Por exemplo, `[LICENÇA](../blob/main/LICENSE)` cria um link para o ficheiro com a [LICENÇA](../blob/master/LICENSE) deste repositório.
 
-Outra forma de criar links é através de link indiretos, como por exemplo:
+Outra forma de criar links é através de links de referência, como por exemplo:
 
 ```
 * [Google][Google search]
