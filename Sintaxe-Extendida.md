@@ -72,4 +72,8 @@ No github pode-se utilizar alertas, como por exemplo
 
 ---
 
+```
+![icon](https://github.githubassets.com/images/modules/dashboard/onboarding/gh-desktop.png)
+```
+
 ![icon](https://github.githubassets.com/images/modules/dashboard/onboarding/gh-desktop.png)
