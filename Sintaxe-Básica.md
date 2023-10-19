@@ -1,6 +1,6 @@
 # A sintaxe básica Markdown
 
-Acima está um título de nível 1 (criado utilizando `# A sintaxe Markdown`).
+Acima está um título de nível 1 (criado utilizando `# A sintaxe básica Markdown`).
 
 Atenção que o espaço depois do `#` é obrigatório.
 
