@@ -1,3 +1,3 @@
-# outra página
+# Página 2
 
-[voltar á pagina principal](home)
+[voltar à pagina principal](markdown)
