@@ -19,11 +19,27 @@ Um título de nível 3 é criado utilizando `###`, e assim sucessivamente, até 
 
 Listas não ordenadas são criadas utilizando um `*`, `+`, ou `-` no início da linha, seguindo de um espaço, e depois o texto.
 
+```
+* item 1
+* item 2
+* item 3
+```
+
 * item 1
 * item 2
 * item 3
 
 Apesar de poderem ser misturados no mesmo nível, é mais comum serem utilizados em níveis diferentes. Para criar níveis diferentes, utilizam-se dois espaços em branco por cada subnivel
+
+```
+* item 1
+  + subitem 1.1
+  + subitem 1.2
+    - subsubitem 1.2.1
+    - subsubitem 1.2.2
+  + subitem 1.3
+* item 2
+```
 
 * item 1
   + subitem 1.1
@@ -37,10 +53,22 @@ Apesar de poderem ser misturados no mesmo nível, é mais comum serem utilizados
 
 Listas ordenadas são criadas utilizando o número inicial (normalmente 1) seguindo de um ponto (`.`), um espaço e depois o texto pretendido.
 
+```
+1. item 1
+2. item 2
+```
+
 1. item 1
 2. item 2
 
 Para criar listas com subitens, deve-se recomeçar cada sublista com o número `1.`
+
+```
+1. item 1
+   1. item 1.1
+   1. item 1.2
+2. item 2
+```
 
 1. item 1
    1. item 1.1
@@ -51,10 +79,17 @@ Para criar listas com subitens, deve-se recomeçar cada sublista com o número `
 
 Existem diversas formas de realçar o texto:
 
-* _itálico_, escrevendo o texto entre dois `_` (`_itálico_`)
-* **negrito**, escrevendo o texto entre dois `*` (`**negrito**`)
-* ``fonte de espaçamento fixo``, escrevendo o texto entre dois `` ` `` (` ``fonte de espaçamento fixo`` `)
-* ~~riscado~~, escrevendo o texto entre dois `~` (`~~riscado~~`)
+```
+* _itálico_, escrevendo o texto entre dois `_`
+* **negrito**, escrevendo o texto entre dois `*`
+* ``fonte de espaçamento fixo``, escrevendo o texto entre dois `` ` ``
+* ~~riscado~~, escrevendo o texto entre dois `~`
+```
+
+* _itálico_, escrevendo o texto entre dois `_`
+* **negrito**, escrevendo o texto entre dois `*`
+* ``fonte de espaçamento fixo``, escrevendo o texto entre dois `` ` ``
+* ~~riscado~~, escrevendo o texto entre dois `~`
 
 ## Links
 
@@ -98,12 +133,12 @@ Pode-se escrever código na linha escrevendo o código entre dois `` ` ``, como 
 
 No caso de ser necessário escrever uma listagem de código, deve-se escrever a listagem entre dois blocos que iniciam com `` ``` ``, como por exemplo
 
-~~~
+````
 ```python
 if __name__ == '__main__':
     print("Hello World!")
 ```
-~~~
+````
 
 ```python
 if __name__ == '__main__':
@@ -113,6 +148,12 @@ if __name__ == '__main__':
 ## Citação de texto
 
 Escrever citações de algum texto pode ser obtido começando a(s) linha(s) com o sinal `>`, como as linhas abaixo
+
+```
+> The Markdown Guide is a free and open-source reference guide that
+> explains how to use Markdown, the simple and easy-to-use markup
+> language you can use to format virtually any document.
+```
 
 > The Markdown Guide is a free and open-source reference guide that
 > explains how to use Markdown, the simple and easy-to-use markup
