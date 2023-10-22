@@ -119,7 +119,7 @@ cujo resultado é
 [1]: https://github.com
 [Markdown Guide]: https://www.markdownguide.org/
 
-Finalmente, podem-se criar links para as seções de um documento, com por exemplo, o link [voltar acima](#a-sintaxe-basica-markdown) volta à seção "A sintaxe Markdown, no início da página.
+Finalmente, podem-se criar links para as seções de um documento, com por exemplo, o link [voltar acima](#a-sintaxe-basica-markdown) (`[voltar acima](#a-sintaxe-basica-markdown)`) volta à seção "A sintaxe Markdown, no início da página.
 
 ## Imagens
 
