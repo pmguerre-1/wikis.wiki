@@ -162,3 +162,5 @@ Escrever citações de algum texto pode ser obtido começando a(s) linha(s) com 
 ---
 
 A linha acima foi criada utilizando `---`, o que cria um separador horizontal.
+
+![imagem](https://github.com/pmguerre-aulas/wikis/assets/146948000/03cd8aa1-d792-4693-8e1e-7abf8877b622)
